@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://xn--vangnlkev-t9ac.com.tr/sitemap.xml

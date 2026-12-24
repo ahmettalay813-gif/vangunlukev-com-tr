@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Van Günlük Ev Logosu">
+  <defs>
+    <linearGradient id="vgeBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#171A22"/>
+      <stop offset="100%" stop-color="#0C0E13"/>
+    </linearGradient>
+    <linearGradient id="vgeGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F4DBA4"/>
+      <stop offset="50%" stop-color="#D7A756"/>
+      <stop offset="100%" stop-color="#B07D32"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#vgeBg)"/>
+  <!-- Double Octagonal Crest -->
+  <polygon points="168,52 344,52 460,168 460,344 344,460 168,460 52,344 52,168" fill="none" stroke="url(#vgeGold)" stroke-width="6" stroke-linejoin="round"/>
+  <polygon points="178,68 334,68 444,178 444,334 334,444 178,444 68,334 68,178" fill="none" stroke="url(#vgeGold)" stroke-width="2.5" stroke-opacity="0.7" stroke-linejoin="round"/>
+  <!-- Architectural Roofline -->
+  <path d="M132 224 L256 128 L380 224" fill="none" stroke="url(#vgeGold)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Pointed Arch & Columns -->
+  <path d="M168 206 V362 H198 V256 C198 208 232 182 256 168 C280 182 314 208 314 256 V362 H344 V206" fill="none" stroke="url(#vgeGold)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Interlocking V Monogram -->
+  <path d="M214 244 L256 326 L298 244" fill="none" stroke="url(#vgeGold)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M236 244 L256 286 L276 244" fill="none" stroke="url(#vgeGold)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.85"/>
+</svg>
